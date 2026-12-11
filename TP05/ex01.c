@@ -2,9 +2,9 @@
 
 int ft_recursive_factorial(int nbr)
 {
-    if (nbr < 1)
+    if (nbr < 0)
         return 0;
-    if (nbr == 1)
+    if (nbr == 0)
     return 1;
     
     int factorielle = 1;
