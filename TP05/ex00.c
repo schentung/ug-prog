@@ -2,7 +2,7 @@
 
 int ft_iterative_factorial(int nbr)
 {
-    if (nbr < 1)
+    if (nbr < 0)
         return 0;
     int factorielle = 1;
     for (int i = 0; i < nbr; i++)
