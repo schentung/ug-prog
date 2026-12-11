@@ -2,20 +2,14 @@
 
 void ft_array_sort_asc(int tab[], int size)
 {
-    for (int i = 0; i < size - 1; i++) {
-        int echange = 0;
+    for (int i = 1; i < size; i++) {
+        int cle = tab[i];
+        int j = i - 1;
 
-        for (int j = 0; j < size - 1 - i; j++) {
-            if (tab[j] > tab[j + 1]) {
-                int temp = tab[j];
-                tab[j] = tab[j + 1];
-                tab[j + 1] = temp;
-                echange = 1;
-            }
+        while (j >= 0 && tab[j] > cle) {
+            tab[j + 1] = tab[j];
+            j--;
         }
-
-        if (!echange) {
-            break;
-        }
+        tab[j + 1] = cle;
     }
 }
