@@ -6,7 +6,7 @@ int ft_str_len(char *str)
     
     while (str[i])
         i++;
-        return i;
+    return i;
 }
 
 char *ft_substr(char *str, int start, int length)
