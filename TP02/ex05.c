@@ -20,6 +20,6 @@ void ft_print_even_odd(int start, int end) {
             printf("%d", i);
         }
     }
-    if (even && odd)
+    if (even || odd)
         printf("\n");
 }
