@@ -7,6 +7,6 @@ int ft_super_power(int number, int power)
     if (power < 0)
         return 0;
     while (power--)
-        resultat *= number
+        resultat *= number;
     return resultat;
 }
