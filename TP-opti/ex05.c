@@ -1,26 +1,37 @@
 #include <stdio.h>
 
-void ft_super_array_sort(int tab[], int size)
+void ft_quick_sort(int tab[], int size)
 {
-    int i;
-    int j;
+    int i = 0;
+    int j = size - 1;
+    int pivot;
     int temp;
     
-    i = 0;
-    while (i < size - 1)
+    if (size < 2)
+        return;
+    pivot = tab[size / 2];
+    while (i <= j)
     {
-        j = 0;
-        while (j < size - i - 1)
+        while (tab[i] < pivot)
+            i++;
+        while (tab[j] > pivot)
+            j--;
+        if (i <= j)
         {
-            if (tab[j] > tab[j + 1])
-            {
-                temp = tab[j];
-                tab[j] = tab[j + 1];
-                tab[j + 1] = temp;
-            }
-            j++;
+            temp = tab[i];
+            tab[i++] = tab[j];
+            tab[j--] = temp;
         }
-        i++;
     }
-   
+    if (j > 0)
+        ft_quick_sort(tab, j + 1);
+    if (i < size)
+        ft_quick_sort(tab + i, size - i);
+}
+
+void ft_super_array_sort(int tab[], int size)
+{
+    if (size < 2)
+        return;
+    ft_quick_sort(tab, size);
 }
