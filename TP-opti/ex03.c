@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int ft_is_prime(int number)
+int ft_super_is_prime(int number)
 {
     int i = 2;
     if (number < 2)

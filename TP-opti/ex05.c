@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int ft_super_array_sort(int tab[], int size)
+void ft_super_array_sort(int tab[], int size)
 {
     int i;
     int j;
