@@ -6,7 +6,13 @@ int ft_super_power(int number, int power)
     
     if (power < 0)
         return 0;
-    while (power--)
-        resultat *= number;
+    while (power > 0)
+    {
+        if (power % 2 == 1)
+            resultat *= number;
+        number *= number;
+        power /= 2;
+    }
+    
     return resultat;
 }
