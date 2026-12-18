@@ -4,23 +4,16 @@ int ft_strstr(char *src, char *search)
 {
     int i = 0;
     int j;
-    int temp;
     
-    while (src[i] != '\0')
+    if (!search[0])
+        return 1;
+    while (src[i])
     {
         j = 0;
-        if (src[i] == search[0])
-        {
-            while (src[i] == search[j])
-            {
-                temp = i;
-                temp++;
-                j++;
-                if (search[j] == '\0')
-                    return 1;
-                i = temp;
-            }
-        }
+        while (search[j] && src[i + j] == search[j])
+            j++;
+        if (!search[j])
+            return 1;
         i++;
     }
     return 0;
